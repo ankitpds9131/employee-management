@@ -1,0 +1,24 @@
+twilio.account_sid: AC5ccac9ecc4f7cc090bc8c81da003ef06
+twilio.auth_token: 6b375f45bf36373f5ef35f944b686214
+twilio.phone_number: +19799780719
+
+emp:
+  emp-name: Ankit;
+
+
+server:
+  port: 8080
+spring:
+  datasource:
+    url: jdbc:mariadb://localhost:3306/sys
+    username: root
+    password: Ashish@98123
+    driver-class-name: org.mariadb.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: none # or create, create-drop, validate, none
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MariaDBDialect		
